@@ -1,0 +1,55 @@
+HEMLOCK HEX   /   OOP Lab presentation
+
+
+RUN
+Create a C++ console project with C++11 or newer. Include main.cpp,
+HemLockHex.cpp and HemLockHex.h. Replace any starter main.cpp.
+From a terminal in this folder, compile with
+  g++ -std=c++11 main.cpp HemLockHex.cpp -o HemLockHex
+Run .\HemLockHex.exe on Windows or ./HemLockHex on Linux.
+
+USING THE NOTEBOOK
+1. Choose 1, select a free slot from 1 to 9 and enter your case title.
+2. Choose 1 to add each record. Choose 2 then 0 to see all IDs.
+3. Choose 3, enter two IDs and describe their relationship.
+4. Choose 4 then 0 to view all arrows, or enter a record ID to filter.
+5. Choose 9 to save. Use 2 on the opening menu to reopen your case.
+
+VIVA GUIDE
+Lab 02   Record hides its ID and Note hides its character buffer.
+         getId reads an ID. setText updates the note.
+Lab 03   Connection has default and parameterized constructors.
+         The header declares classes. The source defines their methods.
+Labs 04 and 05
+         In edit(), snapshot() returns an independent Note by value.
+         A shallow pointer copy would lose the old text on editing and
+         risk deleting the same memory twice. The copy constructor and
+         assignment operator copy characters. this checks self-assignment.
+Lab 06   Record initializes the const ID in its initializer list.
+         The static count tracks live records across all record types.
+         show() is const because it only displays information.
+Lab 07   links stores objects. records stores pointers to objects.
+         touches takes a Connection by const reference as a friend function.
+         CaseFile is a friend class for reading private record and link data.
+Lab 10   Composition means the case owns its timeline and connections.
+         Aggregation means the timeline refers to existing events.
+         Only the case deletes the records.
+Lab 11   Record has two public derived classes. An Event is a Record
+         through both branches. Public inheritance keeps public members
+         public and protected members protected. Private data stays hidden
+         from derived classes. Protected or private inheritance would limit
+         the public conversion to Record* used by the records array.
+Lab 12   TimedRecord and LocatedRecord virtually inherit Record. Event
+         initializes one shared Record base. TimedRecord::show() prints
+         the common details and time once. Event then prints the place.
+         Virtual inheritance shares data. Virtual functions select which
+         show() to run through a Record pointer. These are different uses.
+
+SCOPE
+The board prints one directed arrow per line. A location typed into an
+event does not create a link. Add a Location record and connect it manually.
+Only descriptions can be edited. Remove an incorrect arrow and add it again.
+Use one line per entry. Each case holds 60 records and 120 arrows.
+Slots 1 to 9 hold personal cases. Save before closing the console.
+File I/O is an extension. Saves are plain text in the working folder.
+Use fictional data. 

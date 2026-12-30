@@ -1,0 +1,10 @@
+case[1-9].txt
+*.exe
+*.o
+*.obj
+/HemLockHex
+.vs/
+build/
+Debug/
+Release/
+x64/
