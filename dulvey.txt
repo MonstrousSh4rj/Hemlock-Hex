@@ -1,0 +1,215 @@
+RedThread1
+What Happened in Dulvey, Louisiana?
+33
+2
+Jack Baker
+Jack attacked intruders. Three years earlier, he carried two survivors home. What changed him?
+1
+Mia Winters
+Ethan's missing wife was secretly escorting Eveline aboard the tanker.
+3
+Ethan Winters
+He followed a message to Dulvey and found Mia locked in a basement cell.
+3
+Zoe Baker
+Jack's daughter saw her family change after the storm. She guided Ethan by phone.
+2
+Marguerite Baker
+Jack's wife guarded the old house and pursued Mia there.
+2
+Lucas Baker
+Jack's son set traps for captives. His private messages suggest he acted independently.
+1
+Clancy Jarvis
+The Sewer Gators cameraman survived the guest house only to die in Lucas's trap.
+1
+Deputy Anderson
+The deputy came to investigate. Jack killed him in the garage as Ethan watched.
+2
+Eveline (E-001)
+She wanted a family. The mold let her control people and make them see her as a child.
+4
+Email from Mia's account
+The message gave Ethan a location after three years of silence. Who typed it remains unclear.
+Ethan's inbox
+4
+Derelict House Footage
+Clancy filmed the crew finding a hidden passage behind the fireplace. Andre was dead below.
+Guest house
+4
+List of names
+Several entries mark people as dead or turned. Clancy's entry has a single L.
+Guest house basement
+4
+Old videotape
+Mia's memories of the voyage reveal that Eveline escaped supervision before the wreck.
+Wrecked tanker
+4
+E-001 photograph
+A photograph of the elderly woman bears the same code as the child in the research files.
+Baker estate
+4
+Lucas's email archive
+Lucas told his contacts that treatment had freed him from Eveline's control. He kept pretending.
+Salt mine laboratory
+4
+Trap recording
+The recording shows how Lucas trapped Clancy in a room that caught fire.
+Main house attic
+4
+Research reports
+The files explain how the mold alters perception and lets Eveline influence behavior.
+Salt mine laboratory
+5
+Baker estate
+The family's property outside Dulvey, Louisiana. The main house connects to a garage.
+5
+Guest house
+A concealed entrance leads down to the cells where Ethan found Mia.
+5
+Wrecked tanker
+The wreck in the bayou connects the Baker family to Mia's missing years.
+5
+Salt mine laboratory
+A hidden research site holds records of Eveline and Lucas's correspondence.
+6
+The rescuer became an attacker
+Zoe's account places the change in Jack after the rescue. His violence came later.
+6
+Two faces, one identity
+The old woman and the girl were both Eveline. The child was a vision of her younger self.
+6
+Lucas's responsibility
+The emails and trap recording undermine the claim that Eveline forced every act of violence.
+6
+Case finding
+Eveline brought the mold into the household after the wreck. Jack was both a victim and an attacker.
+7
+The tanker runs aground
+Eveline breaks loose during a storm. October 2014 is known. The day and clock times are estimates.
+2014-10-05 21:00
+Bayou near Dulvey
+7
+Jack brings two survivors home
+Jack takes Mia and Eveline inside. Zoe sees her parents change that night.
+2014-10-05 22:30
+Baker estate
+7
+A film crew disappears
+Clancy follows Andre's trail through the hidden passage. The camera keeps rolling.
+2017-06-01 23:00
+Guest house
+7
+Ethan finds Mia
+Ethan recognizes the fireplace from Clancy's tape and reaches the basement cell.
+2017-07-19 17:30
+Guest house
+7
+The deputy is killed
+Ethan meets the deputy in the garage. Jack attacks before the deputy can call for help.
+2017-07-19 20:00
+Main house garage
+7
+Mia remembers the voyage
+Back aboard the wreck, Mia remembers her assignment and how Eveline escaped.
+2017-07-20 02:00
+Wrecked tanker
+7
+Ethan uncovers the research
+The lab files explain the visions. Lucas's messages reveal a separate trail of responsibility.
+2017-07-20 04:00
+Salt mine laboratory
+7
+The survivors escape
+Ethan defeats Eveline. Chris Redfield and his team evacuate Ethan and Mia at dawn.
+2017-07-20 06:00
+Baker estate
+44
+10 29
+led to
+3 2
+found
+29 19
+took place in
+11 19
+revealed a passage in
+7 11
+filmed
+28 11
+left behind
+12 7
+lists
+16 7
+shows the death of
+6 16
+designed the trap in
+3 30
+witnessed
+1 8
+killed
+30 18
+took place at
+5 1
+married
+4 1
+is the daughter of
+4 3
+guided
+4 27
+witnessed
+1 2
+rescued
+1 9
+brought home
+26 20
+left behind
+26 27
+led to
+27 18
+took place at
+27 22
+preceded
+22 1
+explains the change in
+2 9
+escorted
+13 31
+triggered
+31 2
+restored the memories of
+13 20
+found aboard
+14 9
+identifies
+14 23
+supports
+17 23
+explains
+17 21
+recovered from
+32 15
+uncovered
+15 6
+written by
+15 24
+supports
+16 24
+supports
+24 6
+concerns
+9 1
+controlled
+9 5
+controlled
+17 25
+supports
+22 25
+supports
+25 9
+identifies the source as
+33 9
+ended the threat from
+33 3
+included the rescue of
+33 2
+included the rescue of

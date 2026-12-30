@@ -9,18 +9,22 @@ Record what you saw. Connect the clues. Decide what to investigate next.</p>
   <a href="#the-midnight-archive">Case walkthrough</a> ·
   <a href="#run-hemlock-hex">Build and run</a> ·
   <a href="#inside-the-code">Class diagram</a> ·
-  <a href="Guide.txt">Viva guide</a>
+  <a href="#sample-cases">Sample cases</a> ·
+  <a href="#presentation-and-study-materials">Slides and study guides</a>
 </p>
 
 ## The Midnight Archive
 
-Noor saw a courier leave through the East Gate. Later, someone found a key under a bench by that gate. **Did the courier drop it?**
+Claire saw a courier leave through the East Gate at 9 PM. Fifteen minutes later, she found Key 17 under a bench near that gate. Jack says the key belongs to the courier. **What did Claire actually see?**
 
-![Console output listing three connections, with a companion diagram showing the courier and Key 17 both linked to the East Gate](case-board.png)
+```mermaid
+flowchart LR
+    C["1 · Claire"] -->|saw| R["2 · Courier"]
+    R -->|left through| G["3 · East Gate"]
+    K["4 · Key 17"] -->|found near| G
+```
 
-The two clues share a location. Nothing yet ties the key to the courier. In Hemlock Hex, you decide which connections the evidence supports.
-
-The left panel shows output from a fictional case entered in the program. The right panel illustrates those same arrows. The app runs in a text console and starts with no preloaded cases.
+This diagram follows the arrows in [the Key 17 sample](key-17.txt). The console displays the same links as text. Both clues point to the gate. Neither establishes who owns the key.
 
 ### Follow a clue
 
@@ -47,6 +51,33 @@ g++ -std=c++11 main.cpp HemLockHex.cpp -o HemLockHex
 **Windows** · Run `HemLockHex.exe`. In Visual Studio, add [main.cpp](main.cpp), [HemLockHex.cpp](HemLockHex.cpp) and [HemLockHex.h](HemLockHex.h) to a C++ console project.
 
 Choose **1** to open a new case in a free slot, or **2** to resume a saved one. Each of the nine slots holds up to 60 records and 120 connections. Saves are plain text in the working folder and excluded from Git. Use fictional data.
+
+## Sample cases
+
+| File | Records | Links | Try this |
+| --- | ---: | ---: | --- |
+| [Who dropped Key 17?](key-17.txt) | 7 | 3 | Choose **4**, then **3** to isolate the East Gate. Choose **8** to find Jack’s unlinked statement. |
+| [Murder at the Mansion](mansion.txt) | 11 | 10 | Choose **4**, then **2** to compare the links involving Ali. |
+| [What Happened in Dulvey, Louisiana?](dulvey.txt) | 33 | 44 | Choose **4**, then **1** to follow Jack Baker. Choose **7** for the timeline. |
+
+The Dulvey example contains story spoilers for *Resident Evil 7 biohazard*. Some timestamps are estimates.
+
+Copy one example into the folder where you run the program. Use an unused name from `case1.txt` through `case9.txt` to keep existing saves safe. For example, to use slot 1 on Linux or macOS, run
+
+```sh
+cp -n key-17.txt case1.txt
+./HemLockHex
+```
+
+On Windows, copy the file in File Explorer and rename the copy to `case1.txt` if that slot is free. Choose **2** on the opening menu, then enter the slot number. Saving updates the working copy. The original example stays available for another run.
+
+## Presentation and study materials
+
+| PDF | What it covers |
+| --- | --- |
+| [Presentation](presentation.pdf) | 16 slides following the Key 17 investigation |
+| [Roman Urdu speaker notes](speaker-notes-roman-urdu.pdf) | Three parts covering slides 1–6, 7–11 and 12–16 |
+| [Project report](project-report.pdf) | Requirements, class relationships, tests and limitations |
 
 ## Inside the code
 

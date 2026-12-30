@@ -1,0 +1,62 @@
+RedThread1
+Murder at the Mansion
+11
+1
+Ahmad
+found dead inside his bedroom
+2
+Ali
+Business partner of Ahmad who had a financial dispute with him
+2
+Sara
+ Wife of Ahmad who would inherit his property
+3
+Hassan
+Saw Ali entering the mansion at 9 PM
+4
+Knife
+Ali's fingerprints were found on the handle
+Kitchen
+4
+CCTV Footage
+Shows Ali entering the mansion at 9 PM
+Entrance
+4
+Threatening Letter
+Handwriting appears similar to Sara's
+Bedroom
+5
+Kitchen
+Knife recovered near the sink
+5
+Bedroom
+Main crime scene
+6
+Suspicious Behaviour
+Ali appeared nervous when questioned about the knife
+7
+Ali entered mansion
+Confirmed through CCTV footage
+2026-05-12 21:00
+Main Entrance
+10
+4 2
+Saw entering the mansion
+2 5
+Fingerprints found on
+5 8
+Found in
+2 1
+Business partner 
+3 1
+Wife of
+6 2
+Recorded entry of
+3 7
+ Possible author of
+7 9
+Found in
+1 9
+Found dead in
+10 2
+Observed in

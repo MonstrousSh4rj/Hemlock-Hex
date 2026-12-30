@@ -1,0 +1,36 @@
+RedThread1
+Who dropped Key 17?
+7
+3
+Claire
+Saw the courier leave and later found a key under a bench.
+2
+Courier
+Left the farmhouse through the East Gate.
+5
+East Gate
+A bench stands near the gate.
+4
+Key 17
+Claire found this key fifteen minutes after the courier left.
+Under the bench by the East Gate
+7
+Departure
+Claire saw the courier leave.
+2026-02-28 21:00
+East Gate
+7
+Discovery
+Claire found Key 17 under the bench.
+2026-02-28 21:15
+East Gate
+6
+Jack's statement
+Jack says the key belongs to the courier. What would confirm that?
+3
+1 2
+saw
+2 3
+left through
+4 3
+found near
